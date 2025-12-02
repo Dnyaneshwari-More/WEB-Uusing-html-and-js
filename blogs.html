@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Blogs</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background-color:#004aad;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 5px 0 0;
+    }
+
+    /* Blog Section */
+    .blogs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .blog-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+    .blog-card:hover {
+      transform: translateY(-5px);
+    }
+    .blog-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .blog-content {
+      padding: 20px;
+    }
+    .blog-content h3 {
+      margin: 0 0 10px;
+      color: #004aad;
+    }
+    .blog-content p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+    .blog-content a {
+      text-decoration: none;
+      color: #fff;
+      background: #004aad;
+      padding: 8px 15px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    .blog-content a:hover {
+      background: #003080;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #222;
+      color: #aaa;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Our Company Blog</h1>
+    <p>Insights, updates, and stories from our team</p>
+  </header>
+
+  <section class="blogs">
+    <div class="blog-card">
+      <img src="./image1.png" height="400px"  width="200px"  alt="Blog 1">
+      <div class="blog-content">
+        <h3>Transforming Businesses with Technology</h3>
+        <p>Discover how digital transformation is reshaping service-based companies and driving customer success.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="./image2.png" height="400px"   width="200px" alt="Blog 2">
+      <div class="blog-content">
+        <h3>Customer-Centric Solutions</h3>
+        <p>We believe customer-first strategies are key to long-term growth. Learn how we implement them.</p>
+        <a href="./Module 3.pdf" target="_blank">Read More</a>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="./blog4.png"height="400px"   width="200px" alt="Blog 3">
+      <div class="blog-content">
+        <h3>Innovations in IT Services</h3>
+        <p>From cloud to AI, explore how innovation in IT services is unlocking new opportunities for businesses.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="./blog3.png"height="400px"   width="200px" alt="Blog 3">
+      <div class="blog-content">
+        <h3>Innovations in IT Services</h3>
+        <p>From cloud to AI, explore how innovation in IT services is unlocking new opportunities for businesses.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+
+
+    <div class="blog-card">
+      <img src="./blog5.png"height="400px"   width="200px" alt="Blog 3">
+      <div class="blog-content">
+        <h3>Digital Transformation in Construction, Operations, and Airports Industry</h3>
+        <p>Pivoting today’s construction enterprise into a next-generation digital organization driven by high productivity, real time visibility and control across the entire project lifecycle</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+
+
+  </section>
+
+  <footer>
+    <p>© 2025 ServiceCo. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
+
+</body>
+</html> 

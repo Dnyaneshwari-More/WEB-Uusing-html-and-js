@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Signup Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #82a0ff, #7be0c6);
+    }
+
+    .container {
+      background: #fff;
+      width: 450px;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      text-align: center;
+      transition: 0.3s ease-in-out;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #004aad;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .input-box {
+      margin: 15px 0;
+      text-align: left;
+    }
+
+    .input-box label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 6px;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      outline: none;
+      transition: 0.3s;
+      font-size: 15px;
+    }
+
+    .input-box input:focus {
+      border-color: #004aad;
+      box-shadow: 0 0 8px rgba(0,74,173,0.3);
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      margin-top: 18px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #004aad, #00bcd4);
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0,74,173,0.3);
+    }
+
+    .toggle-link {
+      margin-top: 15px;
+      display: block;
+      color: #004aad;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .toggle-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Hide Signup form by default */
+    #signup {
+      display: none;
+    }
+
+    /* Toggle effect with checkbox */
+    #toggle:checked ~ #login {
+      display: none;
+    }
+
+    #toggle:checked ~ #signup {
+      display: block;
+    }
+
+    /* Hide the checkbox */
+    #toggle {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <input type="checkbox" id="toggle">
+
+  <!-- Login Form -->
+  <div class="container" id="login">
+    <h2>Login</h2>
+    <form>
+      <div class="input-box">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+      <div class="input-box">
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required>
+      </div>
+      <button type="submit" class="btn">Login</button>
+      <label for="toggle" class="toggle-link">Don't have an account? Sign Up</label>
+    </form>
+  </div>
+
+  <!-- Signup Form -->
+  <div class="container" id="signup">
+    <h2>Sign Up</h2>
+    <form>
+      <div class="input-box">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+      </div>
+      <div class="input-box">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+      <div class="input-box">
+        <label>Password</label>
+        <input type="password" placeholder="Create a password" required>
+      </div>
+      <div class="input-box">
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm your password" required>
+      </div>
+      <button type="submit" class="btn">Sign Up</button>
+      <label for="toggle" class="toggle-link">Already have an account? Login</label>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service - Velro IT Solutions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Rye&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">  
+
+  <style>
+   
+
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #fff;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* Navbar */
+    .navbar {
+      background: #004aad;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+    }
+
+    .navbar .logo {
+      font-family: 'Rye', cursive;
+      font-size: 28px;
+      font-weight: bold;
+      color: #fff;
+      font-family: 'Courier New', Courier, monospace;
+    }
+
+    .navbar ul {
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar ul li a {
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navbar ul li a:hover,
+    .navbar ul li a.active {
+      border-bottom: 2px solid #fff;
+    }
+
+    /* Hero */
+    .hero {
+      font-family: 'Rye', cursive;
+      background: #bdcaea;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 { font-size: 42px; color: #111; margin-bottom: 10px; }
+    .hero p { color: #004aad; }
+
+    /* Banner */
+    .banner {
+      text-align: center;
+      font-family: 'Rye', cursive;
+      color: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px 15px;
+      font-size: 18px;
+      background: #eaf0ff;
+    }
+
+    /* Services Section */
+    .services {
+      display: flex;
+      gap: 30px;
+      padding: 60px 40px;
+      background: #f5f8ff; /* corporate background */
+    }
+
+    .services .intro {
+      flex: 1;
+      background: #eaf0ff;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .services .intro h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #0f3187;
+    }
+
+    .services .intro p {
+      color: #444;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .services .grid {
+      flex: 3;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .service-card {
+      padding: 25px;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      background: #fff;
+      text-align: left;
+      transition: 0.3s ease-in-out;
+    }
+
+    .service-card i {
+      margin-bottom: 15px;
+    }
+
+    .service-card h3 {
+      margin: 10px 0;
+      font-size: 18px;
+      color: #0f3187;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 15px;
+      line-height: 1.5;
+    }
+
+    .service-card a {
+      font-size: 14px;
+      font-weight: bold;
+      color: #004aad;
+      transition: color 0.2s;
+    }
+
+    .service-card:hover {
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      transform: translateY(-6px);
+      border-color: #004aad;
+    }
+
+    .service-card a:hover {
+      color: #0f3187;
+    }
+
+    /* Newsletter */
+    .newsletter {
+      background: #004aad;
+      text-align: center;
+      padding: 40px 20px;
+      color: #fff;
+    }
+
+    .newsletter input {
+      padding: 12px;
+      width: 350px;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .newsletter button {
+      padding: 12px 20px;
+      border: none;
+      background: #1925a1;
+      color: #fff;
+      margin-left: 10px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .newsletter p {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    /* Footer */
+    .footer {
+      background: #111;
+      color: #ccc;
+      padding: 50px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+    }
+
+    .footer h3 { margin-bottom: 15px; color: #fff; }
+
+    .footer ul li { margin-bottom: 8px; }
+    .footer ul li a { color: #ccc; transition: 0.2s; }
+    .footer ul li a:hover { color: #fff; }
+
+    .footer .gallery img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      margin: 4px;
+      border-radius: 4px;
+    }
+
+    .footer .social a {
+      margin-right: 10px;
+      background: #457de7;
+      padding: 6px 8px;
+      border-radius: 4px;
+      color: #fff;
+    }
+
+    .copyright {
+      text-align: center;
+      background: #0d2b23;
+      padding: 15px;
+      color: #888;
+      font-size: 14px;
+      border-top: 1px solid #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">VELRO</div>
+    
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    
+    <h1>Our Services</h1>
+    <p>Technology solutions tailored for modern businesses.</p>
+  </div>
+
+  <!-- Banner -->
+  <div class="banner">
+    <p>Together, we build secure, scalable, and smart IT solutions for growth.</p>
+  </div>
+
+  <!-- Services -->
+  <section class="services">
+    <div class="intro">
+      <img src="./ser8.png" alt="" width="350px" height="100px">
+      <h2>Our IT Solutions</h2>
+      <p>We deliver innovative technology services that empower businesses to grow, stay secure, and remain future-ready.</p>
+    </div>
+
+    <div class="grid">
+      <div class="service-card">
+        <i class="fa-solid fa-cloud fa-2x" style="color:#004aad;"></i>
+        <h3>Cloud Solutions</h3>
+        <p>Scalable and secure cloud services to help businesses optimize infrastructure and reduce costs.</p>
+        <a href="#">READ MORE</a>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-shield-halved fa-2x" style="color:#004aad;"></i>
+        <h3>Cybersecurity</h3>
+        <p>Protect your business with end-to-end security for networks, data, and applications.</p>
+        <a href="#">READ MORE</a>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-code fa-2x" style="color:#004aad;"></i>
+        <h3>Software Development</h3>
+        <p>Custom-built applications tailored to specific business needs with modern technologies.</p>
+        <a href="#">READ MORE</a>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-chart-line fa-2x" style="color:#004aad;"></i>
+        <h3>Data Analytics & AI</h3>
+        <p>Transform raw data into actionable insights with advanced analytics and AI solutions.</p>
+        <a href="#">READ MORE</a>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-briefcase fa-2x" style="color:#004aad;"></i>
+        <h3>IT Consulting</h3>
+        <p>Expert advisory services to align IT strategies with business goals and digital growth.</p>
+        <a href="#">READ MORE</a>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-server fa-2x" style="color:#004aad;"></i>
+        <h3>Managed IT Services</h3>
+        <p>24/7 monitoring, support, and maintenance to ensure seamless IT operations.</p>
+        <a href="#">READ MORE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <input type="email" placeholder="Enter Your Email">
+    <button>Subscribe</button>
+    <p>Don’t worry, we won’t spam you with emails.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div>
+      <h3>Our Office</h3>
+      <p>123 Street, New York, USA</p>
+      <p>📞 +012 345 67890</p>
+      <p>📧 info@example.com</p>
+      <div class="social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Our Services</a></li>
+        <li><a href="#">Terms & Condition</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Business Hours</h3>
+      <p>Mon - Fri: 09:00 am - 07:00 pm</p>
+      <p>Saturday: 09:00 am - 12:00 pm</p>
+      <p>Sunday: Closed</p>
+    </div>
+    <div>
+      <h3>Gallery</h3>
+      <div class="gallery">
+        <img src="./ser2.png" alt="">
+        <img src="./ser3.png" alt="">
+        <img src="./ser4.png" alt="">
+        <img src="./ser5.png" alt="">
+        <img src="./ser6.png" alt="">
+        <img src="./ser7.png" alt="">
+      </div>
+    </div>
+  </footer>
+
+  <div class="copyright">
+    © Your Site Name, All Rights Reserved. | Designed by HTML Codex
+  </div>
